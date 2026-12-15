@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "port-congestion-pulse",
-    "generated": "2026-12-14T14:51:17.491806+00:00",
+    "generated": "2026-12-15T14:23:19.639343+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–9 days",
@@ -9,95 +9,40 @@
     "coverage": "4/4",
     "confidence": "MEDIUM",
     "source_notes": [
-      "port_flow: retained validated snapshot (RuntimeError)",
-      "chokepoint_flow: retained validated snapshot (RuntimeError)",
-      "weather_forecast: retained validated snapshot (RuntimeError)",
-      "hazard_proximity: retained validated snapshot (RuntimeError)"
+      "chokepoint_flow: retained validated snapshot (RuntimeError)"
     ]
   },
   "warning": {
-    "score": 9.3,
-    "raw_score": 9.3,
+    "score": 12.6,
+    "raw_score": 12.6,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Global port disruption pressure is baseline at 9.3/100.",
+    "headline": "Global port disruption pressure is baseline at 12.6/100.",
     "interpretation": "The index combines abnormal vessel-flow patterns with independent forward weather and hazard exposure. It is an early-warning pressure measure, not observed vessel waiting time."
   },
   "components": {
     "port_flow": {
       "key": "port_flow",
-      "score": 17.2,
+      "score": 17.7,
       "status": "BASELINE",
       "weight": 0.35,
       "available": true,
-      "retained": true,
-      "latest_observation": "2026-12-04",
+      "retained": false,
+      "latest_observation": "2026-12-11",
       "coverage": 12,
       "method": "Seven-day mean versus preceding 28-day mean; two-sided 5–40% anomaly scale.",
       "evidence": [
         {
-          "id": "port425",
-          "name": "Guangzhou",
+          "id": "port1073",
+          "name": "Qiwei",
           "country": "China",
-          "lat": 23.0275,
-          "lon": 113.4836,
-          "recent_mean": 30.9,
-          "baseline_mean": 26.4,
-          "change_pct": 17.1,
-          "direction": "surge",
-          "pressure": 34.5,
-          "observations": 42
-        },
-        {
-          "id": "port1425",
-          "name": "Zhangjiangang",
-          "country": "China",
-          "lat": 31.9746,
-          "lon": 120.4288,
-          "recent_mean": 6.9,
-          "baseline_mean": 6.0,
-          "change_pct": 15.0,
-          "direction": "surge",
-          "pressure": 28.5,
-          "observations": 42
-        },
-        {
-          "id": "port45",
-          "name": "Amsterdam",
-          "country": "The Netherlands",
-          "lat": 52.4104,
-          "lon": 4.8196,
-          "recent_mean": 17.6,
-          "baseline_mean": 20.4,
-          "change_pct": -13.7,
+          "lat": 31.9983,
+          "lon": 120.6176,
+          "recent_mean": 11.4,
+          "baseline_mean": 13.7,
+          "change_pct": -16.7,
           "direction": "shortfall",
-          "pressure": 24.8,
-          "observations": 42
-        },
-        {
-          "id": "port57",
-          "name": "Antwerp",
-          "country": "Belgium",
-          "lat": 51.2794,
-          "lon": 4.3178,
-          "recent_mean": 50.3,
-          "baseline_mean": 56.3,
-          "change_pct": -10.7,
-          "direction": "shortfall",
-          "pressure": 16.3,
-          "observations": 42
-        },
-        {
-          "id": "port792",
-          "name": "Nantong",
-          "country": "China",
-          "lat": 31.9863,
-          "lon": 120.8374,
-          "recent_mean": 15.3,
-          "baseline_mean": 13.9,
-          "change_pct": 10.0,
-          "direction": "surge",
-          "pressure": 14.4,
+          "pressure": 33.3,
           "observations": 42
         },
         {
@@ -106,11 +51,50 @@
           "country": "China",
           "lat": 31.1918,
           "lon": 121.6442,
-          "recent_mean": 75.3,
-          "baseline_mean": 83.1,
-          "change_pct": -9.4,
+          "recent_mean": 69.4,
+          "baseline_mean": 82.5,
+          "change_pct": -15.8,
           "direction": "shortfall",
-          "pressure": 12.6,
+          "pressure": 31.0,
+          "observations": 42
+        },
+        {
+          "id": "port1425",
+          "name": "Zhangjiangang",
+          "country": "China",
+          "lat": 31.9746,
+          "lon": 120.4288,
+          "recent_mean": 5.3,
+          "baseline_mean": 6.2,
+          "change_pct": -14.5,
+          "direction": "shortfall",
+          "pressure": 27.0,
+          "observations": 42
+        },
+        {
+          "id": "port792",
+          "name": "Nantong",
+          "country": "China",
+          "lat": 31.9863,
+          "lon": 120.8374,
+          "recent_mean": 12.4,
+          "baseline_mean": 14.0,
+          "change_pct": -11.5,
+          "direction": "shortfall",
+          "pressure": 18.4,
+          "observations": 42
+        },
+        {
+          "id": "port824",
+          "name": "Ningbo",
+          "country": "China",
+          "lat": 29.9208,
+          "lon": 121.8818,
+          "recent_mean": 46.1,
+          "baseline_mean": 49.6,
+          "change_pct": -6.9,
+          "direction": "shortfall",
+          "pressure": 5.5,
           "observations": 42
         },
         {
@@ -119,11 +103,11 @@
           "country": "China",
           "lat": 31.9324,
           "lon": 120.1593,
-          "recent_mean": 12.1,
-          "baseline_mean": 12.0,
-          "change_pct": 0.9,
-          "direction": "surge",
-          "pressure": 0.0,
+          "recent_mean": 11.4,
+          "baseline_mean": 12.1,
+          "change_pct": -5.3,
+          "direction": "shortfall",
+          "pressure": 0.9,
           "observations": 42
         },
         {
@@ -132,9 +116,22 @@
           "country": "The Netherlands",
           "lat": 51.9223,
           "lon": 4.2151,
-          "recent_mean": 81.4,
-          "baseline_mean": 80.6,
-          "change_pct": 1.1,
+          "recent_mean": 82.4,
+          "baseline_mean": 80.7,
+          "change_pct": 2.2,
+          "direction": "surge",
+          "pressure": 0.0,
+          "observations": 42
+        },
+        {
+          "id": "port57",
+          "name": "Antwerp",
+          "country": "Belgium",
+          "lat": 51.2794,
+          "lon": 4.3178,
+          "recent_mean": 54.3,
+          "baseline_mean": 54.2,
+          "change_pct": 0.1,
           "direction": "surge",
           "pressure": 0.0,
           "observations": 42
@@ -145,29 +142,28 @@
           "country": "Singapore",
           "lat": 1.272,
           "lon": 103.7075,
-          "recent_mean": 110.4,
-          "baseline_mean": 115.7,
-          "change_pct": -4.6,
-          "direction": "shortfall",
+          "recent_mean": 115.7,
+          "baseline_mean": 114.8,
+          "change_pct": 0.8,
+          "direction": "surge",
           "pressure": 0.0,
           "observations": 42
         },
         {
-          "id": "port1073",
-          "name": "Qiwei",
+          "id": "port425",
+          "name": "Guangzhou",
           "country": "China",
-          "lat": 31.9983,
-          "lon": 120.6176,
-          "recent_mean": 14.3,
-          "baseline_mean": 13.6,
-          "change_pct": 4.7,
-          "direction": "surge",
+          "lat": 23.0275,
+          "lon": 113.4836,
+          "recent_mean": 26.6,
+          "baseline_mean": 27.4,
+          "change_pct": -3.0,
+          "direction": "shortfall",
           "pressure": 0.0,
           "observations": 42
         }
       ],
-      "source_collected_at": "2026-12-13T22:12:14.409889+00:00",
-      "retained_reason": "Current fetch failed: RuntimeError"
+      "source_collected_at": "2026-12-15T14:23:19.639343+00:00"
     },
     "chokepoint_flow": {
       "key": "chokepoint_flow",
@@ -290,36 +286,36 @@
     },
     "weather_forecast": {
       "key": "weather_forecast",
-      "score": 2.0,
+      "score": 5.7,
       "status": "BASELINE",
       "weight": 0.25,
       "available": true,
-      "retained": true,
-      "latest_observation": "2026-12-13",
+      "retained": false,
+      "latest_observation": "2026-12-15",
       "coverage": 10,
       "method": "Seven-day maximum wind and rolling daily precipitation at ten high-activity ports.",
       "evidence": [
+        {
+          "id": "port824",
+          "name": "Ningbo",
+          "country": "China",
+          "lat": 29.9208,
+          "lon": 121.8818,
+          "max_wind_ms": 9.0,
+          "max_precip_24h_mm": 48.9,
+          "pressure": 21.0,
+          "valid_to": "2026-12-22T12:00:00Z"
+        },
         {
           "id": "port1188",
           "name": "Shanghai",
           "country": "China",
           "lat": 31.1918,
           "lon": 121.6442,
-          "max_wind_ms": 8.2,
-          "max_precip_24h_mm": 35.0,
-          "pressure": 5.6,
-          "valid_to": "2026-12-20T18:00:00Z"
-        },
-        {
-          "id": "port792",
-          "name": "Nantong",
-          "country": "China",
-          "lat": 31.9863,
-          "lon": 120.8374,
-          "max_wind_ms": 7.1,
-          "max_precip_24h_mm": 32.2,
-          "pressure": 2.4,
-          "valid_to": "2026-12-20T18:00:00Z"
+          "max_wind_ms": 6.8,
+          "max_precip_24h_mm": 31.5,
+          "pressure": 1.7,
+          "valid_to": "2026-12-22T12:00:00Z"
         },
         {
           "id": "port517",
@@ -328,9 +324,9 @@
           "lat": 31.9324,
           "lon": 120.1593,
           "max_wind_ms": 6.4,
-          "max_precip_24h_mm": 25.3,
+          "max_precip_24h_mm": 25.4,
           "pressure": 0.0,
-          "valid_to": "2026-12-20T18:00:00Z"
+          "valid_to": "2026-12-22T12:00:00Z"
         },
         {
           "id": "port1114",
@@ -338,10 +334,21 @@
           "country": "The Netherlands",
           "lat": 51.9223,
           "lon": 4.2151,
-          "max_wind_ms": 8.4,
-          "max_precip_24h_mm": 13.4,
+          "max_wind_ms": 8.2,
+          "max_precip_24h_mm": 13.1,
           "pressure": 0.0,
-          "valid_to": "2026-12-20T18:00:00Z"
+          "valid_to": "2026-12-22T12:00:00Z"
+        },
+        {
+          "id": "port792",
+          "name": "Nantong",
+          "country": "China",
+          "lat": 31.9863,
+          "lon": 120.8374,
+          "max_wind_ms": 6.7,
+          "max_precip_24h_mm": 25.8,
+          "pressure": 0.0,
+          "valid_to": "2026-12-22T12:00:00Z"
         },
         {
           "id": "port57",
@@ -349,10 +356,10 @@
           "country": "Belgium",
           "lat": 51.2794,
           "lon": 4.3178,
-          "max_wind_ms": 8.3,
-          "max_precip_24h_mm": 10.7,
+          "max_wind_ms": 7.9,
+          "max_precip_24h_mm": 8.2,
           "pressure": 0.0,
-          "valid_to": "2026-12-20T18:00:00Z"
+          "valid_to": "2026-12-22T12:00:00Z"
         },
         {
           "id": "port1201",
@@ -360,10 +367,10 @@
           "country": "Singapore",
           "lat": 1.272,
           "lon": 103.7075,
-          "max_wind_ms": 5.7,
-          "max_precip_24h_mm": 21.2,
+          "max_wind_ms": 5.2,
+          "max_precip_24h_mm": 23.3,
           "pressure": 0.0,
-          "valid_to": "2026-12-20T18:00:00Z"
+          "valid_to": "2026-12-22T12:00:00Z"
         },
         {
           "id": "port1073",
@@ -371,10 +378,10 @@
           "country": "China",
           "lat": 31.9983,
           "lon": 120.6176,
-          "max_wind_ms": 7.1,
-          "max_precip_24h_mm": 29.6,
+          "max_wind_ms": 6.6,
+          "max_precip_24h_mm": 25.0,
           "pressure": 0.0,
-          "valid_to": "2026-12-20T18:00:00Z"
+          "valid_to": "2026-12-22T12:00:00Z"
         },
         {
           "id": "port425",
@@ -382,10 +389,10 @@
           "country": "China",
           "lat": 23.0275,
           "lon": 113.4836,
-          "max_wind_ms": 5.2,
-          "max_precip_24h_mm": 15.3,
+          "max_wind_ms": 7.2,
+          "max_precip_24h_mm": 13.6,
           "pressure": 0.0,
-          "valid_to": "2026-12-20T18:00:00Z"
+          "valid_to": "2026-12-22T12:00:00Z"
         },
         {
           "id": "port1425",
@@ -393,47 +400,43 @@
           "country": "China",
           "lat": 31.9746,
           "lon": 120.4288,
-          "max_wind_ms": 7.0,
-          "max_precip_24h_mm": 26.3,
+          "max_wind_ms": 6.6,
+          "max_precip_24h_mm": 25.0,
           "pressure": 0.0,
-          "valid_to": "2026-12-20T18:00:00Z"
-        },
-        {
-          "id": "port824",
-          "name": "Ningbo",
-          "country": "China",
-          "lat": 29.9208,
-          "lon": 121.8818,
-          "max_wind_ms": 11.2,
-          "max_precip_24h_mm": 27.2,
-          "pressure": 0.0,
-          "valid_to": "2026-12-20T18:00:00Z"
+          "valid_to": "2026-12-22T12:00:00Z"
         }
       ],
-      "source_collected_at": "2026-12-13T22:12:14.409889+00:00",
-      "retained_reason": "Current fetch failed: RuntimeError"
+      "source_collected_at": "2026-12-15T14:23:19.639343+00:00"
     },
     "hazard_proximity": {
       "key": "hazard_proximity",
-      "score": 0.0,
+      "score": 14.4,
       "status": "BASELINE",
       "weight": 0.15,
       "available": true,
-      "retained": true,
-      "latest_observation": "2026-12-13",
-      "coverage": 0,
+      "retained": false,
+      "latest_observation": "2026-12-15",
+      "coverage": 1,
       "method": "Current GDACS cyclone, flood, and earthquake distance to high-activity ports.",
-      "evidence": [],
-      "source_collected_at": "2026-12-13T22:12:14.409889+00:00",
-      "retained_reason": "Current fetch failed: RuntimeError"
+      "evidence": [
+        {
+          "id": "1582577",
+          "type": "EQ",
+          "name": "Earthquake in Japan",
+          "alert": "Green",
+          "severity": "Magnitude 4.8M, Depth:52.915km",
+          "nearest_port": "Chiba Ko",
+          "country": "Japan",
+          "distance_km": 262,
+          "pressure": 14.4,
+          "updated": "2026-12-14T09:45:44",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1582577&episodeid=1752461&eventtype=EQ"
+        }
+      ],
+      "source_collected_at": "2026-12-15T14:23:19.639343+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-11T07:03:23.417654+00:00",
-      "score": 12.4,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-11T19:50:30.625778+00:00",
       "score": 15.4,
@@ -727,6 +730,11 @@
     {
       "generated": "2026-12-14T14:51:17.491806+00:00",
       "score": 9.3,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-15T14:23:19.639343+00:00",
+      "score": 12.6,
       "status": "BASELINE"
     }
   ],
