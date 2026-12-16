@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "port-congestion-pulse",
-    "generated": "2026-12-15T14:23:19.639343+00:00",
+    "generated": "2026-12-16T08:48:40.045983+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–9 days",
@@ -13,11 +13,11 @@
     ]
   },
   "warning": {
-    "score": 12.6,
-    "raw_score": 12.6,
+    "score": 9.5,
+    "raw_score": 9.5,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Global port disruption pressure is baseline at 12.6/100.",
+    "headline": "Global port disruption pressure is baseline at 9.5/100.",
     "interpretation": "The index combines abnormal vessel-flow patterns with independent forward weather and hazard exposure. It is an early-warning pressure measure, not observed vessel waiting time."
   },
   "components": {
@@ -163,7 +163,7 @@
           "observations": 42
         }
       ],
-      "source_collected_at": "2026-12-15T14:23:19.639343+00:00"
+      "source_collected_at": "2026-12-16T08:48:40.045983+00:00"
     },
     "chokepoint_flow": {
       "key": "chokepoint_flow",
@@ -286,12 +286,12 @@
     },
     "weather_forecast": {
       "key": "weather_forecast",
-      "score": 5.7,
+      "score": 2.1,
       "status": "BASELINE",
       "weight": 0.25,
       "available": true,
       "retained": false,
-      "latest_observation": "2026-12-15",
+      "latest_observation": "2026-12-16",
       "coverage": 10,
       "method": "Seven-day maximum wind and rolling daily precipitation at ten high-activity ports.",
       "evidence": [
@@ -301,65 +301,10 @@
           "country": "China",
           "lat": 29.9208,
           "lon": 121.8818,
-          "max_wind_ms": 9.0,
-          "max_precip_24h_mm": 48.9,
-          "pressure": 21.0,
-          "valid_to": "2026-12-22T12:00:00Z"
-        },
-        {
-          "id": "port1188",
-          "name": "Shanghai",
-          "country": "China",
-          "lat": 31.1918,
-          "lon": 121.6442,
-          "max_wind_ms": 6.8,
-          "max_precip_24h_mm": 31.5,
-          "pressure": 1.7,
-          "valid_to": "2026-12-22T12:00:00Z"
-        },
-        {
-          "id": "port517",
-          "name": "Jiangyin",
-          "country": "China",
-          "lat": 31.9324,
-          "lon": 120.1593,
-          "max_wind_ms": 6.4,
-          "max_precip_24h_mm": 25.4,
-          "pressure": 0.0,
-          "valid_to": "2026-12-22T12:00:00Z"
-        },
-        {
-          "id": "port1114",
-          "name": "Rotterdam",
-          "country": "The Netherlands",
-          "lat": 51.9223,
-          "lon": 4.2151,
-          "max_wind_ms": 8.2,
-          "max_precip_24h_mm": 13.1,
-          "pressure": 0.0,
-          "valid_to": "2026-12-22T12:00:00Z"
-        },
-        {
-          "id": "port792",
-          "name": "Nantong",
-          "country": "China",
-          "lat": 31.9863,
-          "lon": 120.8374,
-          "max_wind_ms": 6.7,
-          "max_precip_24h_mm": 25.8,
-          "pressure": 0.0,
-          "valid_to": "2026-12-22T12:00:00Z"
-        },
-        {
-          "id": "port57",
-          "name": "Antwerp",
-          "country": "Belgium",
-          "lat": 51.2794,
-          "lon": 4.3178,
-          "max_wind_ms": 7.9,
-          "max_precip_24h_mm": 8.2,
-          "pressure": 0.0,
-          "valid_to": "2026-12-22T12:00:00Z"
+          "max_wind_ms": 8.9,
+          "max_precip_24h_mm": 36.7,
+          "pressure": 7.4,
+          "valid_to": "2026-12-23T06:00:00Z"
         },
         {
           "id": "port1201",
@@ -367,10 +312,65 @@
           "country": "Singapore",
           "lat": 1.272,
           "lon": 103.7075,
-          "max_wind_ms": 5.2,
-          "max_precip_24h_mm": 23.3,
+          "max_wind_ms": 5.1,
+          "max_precip_24h_mm": 30.7,
+          "pressure": 0.8,
+          "valid_to": "2026-12-23T06:00:00Z"
+        },
+        {
+          "id": "port1188",
+          "name": "Shanghai",
+          "country": "China",
+          "lat": 31.1918,
+          "lon": 121.6442,
+          "max_wind_ms": 7.2,
+          "max_precip_24h_mm": 20.5,
           "pressure": 0.0,
-          "valid_to": "2026-12-22T12:00:00Z"
+          "valid_to": "2026-12-23T06:00:00Z"
+        },
+        {
+          "id": "port517",
+          "name": "Jiangyin",
+          "country": "China",
+          "lat": 31.9324,
+          "lon": 120.1593,
+          "max_wind_ms": 6.9,
+          "max_precip_24h_mm": 23.0,
+          "pressure": 0.0,
+          "valid_to": "2026-12-23T06:00:00Z"
+        },
+        {
+          "id": "port1114",
+          "name": "Rotterdam",
+          "country": "The Netherlands",
+          "lat": 51.9223,
+          "lon": 4.2151,
+          "max_wind_ms": 8.4,
+          "max_precip_24h_mm": 3.0,
+          "pressure": 0.0,
+          "valid_to": "2026-12-23T06:00:00Z"
+        },
+        {
+          "id": "port792",
+          "name": "Nantong",
+          "country": "China",
+          "lat": 31.9863,
+          "lon": 120.8374,
+          "max_wind_ms": 7.7,
+          "max_precip_24h_mm": 20.6,
+          "pressure": 0.0,
+          "valid_to": "2026-12-23T06:00:00Z"
+        },
+        {
+          "id": "port57",
+          "name": "Antwerp",
+          "country": "Belgium",
+          "lat": 51.2794,
+          "lon": 4.3178,
+          "max_wind_ms": 6.8,
+          "max_precip_24h_mm": 9.3,
+          "pressure": 0.0,
+          "valid_to": "2026-12-23T06:00:00Z"
         },
         {
           "id": "port1073",
@@ -378,10 +378,10 @@
           "country": "China",
           "lat": 31.9983,
           "lon": 120.6176,
-          "max_wind_ms": 6.6,
-          "max_precip_24h_mm": 25.0,
+          "max_wind_ms": 7.4,
+          "max_precip_24h_mm": 21.0,
           "pressure": 0.0,
-          "valid_to": "2026-12-22T12:00:00Z"
+          "valid_to": "2026-12-23T06:00:00Z"
         },
         {
           "id": "port425",
@@ -389,10 +389,10 @@
           "country": "China",
           "lat": 23.0275,
           "lon": 113.4836,
-          "max_wind_ms": 7.2,
-          "max_precip_24h_mm": 13.6,
+          "max_wind_ms": 5.4,
+          "max_precip_24h_mm": 16.4,
           "pressure": 0.0,
-          "valid_to": "2026-12-22T12:00:00Z"
+          "valid_to": "2026-12-23T06:00:00Z"
         },
         {
           "id": "port1425",
@@ -400,48 +400,29 @@
           "country": "China",
           "lat": 31.9746,
           "lon": 120.4288,
-          "max_wind_ms": 6.6,
-          "max_precip_24h_mm": 25.0,
+          "max_wind_ms": 7.2,
+          "max_precip_24h_mm": 22.4,
           "pressure": 0.0,
-          "valid_to": "2026-12-22T12:00:00Z"
+          "valid_to": "2026-12-23T06:00:00Z"
         }
       ],
-      "source_collected_at": "2026-12-15T14:23:19.639343+00:00"
+      "source_collected_at": "2026-12-16T08:48:40.045983+00:00"
     },
     "hazard_proximity": {
       "key": "hazard_proximity",
-      "score": 14.4,
+      "score": 0.0,
       "status": "BASELINE",
       "weight": 0.15,
       "available": true,
       "retained": false,
-      "latest_observation": "2026-12-15",
-      "coverage": 1,
+      "latest_observation": "2026-12-16",
+      "coverage": 0,
       "method": "Current GDACS cyclone, flood, and earthquake distance to high-activity ports.",
-      "evidence": [
-        {
-          "id": "1582577",
-          "type": "EQ",
-          "name": "Earthquake in Japan",
-          "alert": "Green",
-          "severity": "Magnitude 4.8M, Depth:52.915km",
-          "nearest_port": "Chiba Ko",
-          "country": "Japan",
-          "distance_km": 262,
-          "pressure": 14.4,
-          "updated": "2026-12-14T09:45:44",
-          "url": "https://www.gdacs.org/report.aspx?eventid=1582577&episodeid=1752461&eventtype=EQ"
-        }
-      ],
-      "source_collected_at": "2026-12-15T14:23:19.639343+00:00"
+      "evidence": [],
+      "source_collected_at": "2026-12-16T08:48:40.045983+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-11T19:50:30.625778+00:00",
-      "score": 15.4,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-12T07:41:05.944662+00:00",
       "score": 12.6,
@@ -735,6 +716,11 @@
     {
       "generated": "2026-12-15T14:23:19.639343+00:00",
       "score": 12.6,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-16T08:48:40.045983+00:00",
+      "score": 9.5,
       "status": "BASELINE"
     }
   ],
