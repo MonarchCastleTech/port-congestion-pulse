@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "port-congestion-pulse",
-    "generated": "2026-12-26T13:41:55.746802+00:00",
+    "generated": "2026-12-26T22:23:24.908220+00:00",
     "mode": "live",
     "version": "2.0.0",
     "horizon": "0–9 days",
@@ -11,11 +11,11 @@
     "source_notes": []
   },
   "warning": {
-    "score": 20.4,
-    "raw_score": 20.4,
+    "score": 20.2,
+    "raw_score": 20.2,
     "concurrence_bonus": 0.0,
     "status": "BASELINE",
-    "headline": "Global port disruption pressure is baseline at 20.4/100.",
+    "headline": "Global port disruption pressure is baseline at 20.2/100.",
     "interpretation": "The index combines abnormal vessel-flow patterns with independent forward weather and hazard exposure. It is an early-warning pressure measure, not observed vessel waiting time."
   },
   "components": {
@@ -161,7 +161,7 @@
           "observations": 42
         }
       ],
-      "source_collected_at": "2026-12-26T13:41:55.746802+00:00"
+      "source_collected_at": "2026-12-26T22:23:24.908220+00:00"
     },
     "chokepoint_flow": {
       "key": "chokepoint_flow",
@@ -279,11 +279,11 @@
           "observations": 42
         }
       ],
-      "source_collected_at": "2026-12-26T13:41:55.746802+00:00"
+      "source_collected_at": "2026-12-26T22:23:24.908220+00:00"
     },
     "weather_forecast": {
       "key": "weather_forecast",
-      "score": 1.1,
+      "score": 0.0,
       "status": "BASELINE",
       "weight": 0.25,
       "available": true,
@@ -293,26 +293,15 @@
       "method": "Seven-day maximum wind and rolling daily precipitation at ten high-activity ports.",
       "evidence": [
         {
-          "id": "port1114",
-          "name": "Rotterdam",
-          "country": "The Netherlands",
-          "lat": 51.9223,
-          "lon": 4.2151,
-          "max_wind_ms": 12.6,
-          "max_precip_24h_mm": 20.2,
-          "pressure": 4.3,
-          "valid_to": "2027-01-02T12:00:00Z"
-        },
-        {
           "id": "port1188",
           "name": "Shanghai",
           "country": "China",
           "lat": 31.1918,
           "lon": 121.6442,
-          "max_wind_ms": 6.4,
+          "max_wind_ms": 5.3,
           "max_precip_24h_mm": 4.3,
           "pressure": 0.0,
-          "valid_to": "2027-01-02T12:00:00Z"
+          "valid_to": "2027-01-02T18:00:00Z"
         },
         {
           "id": "port517",
@@ -323,7 +312,18 @@
           "max_wind_ms": 6.4,
           "max_precip_24h_mm": 1.2,
           "pressure": 0.0,
-          "valid_to": "2027-01-02T12:00:00Z"
+          "valid_to": "2027-01-02T18:00:00Z"
+        },
+        {
+          "id": "port1114",
+          "name": "Rotterdam",
+          "country": "The Netherlands",
+          "lat": 51.9223,
+          "lon": 4.2151,
+          "max_wind_ms": 10.3,
+          "max_precip_24h_mm": 20.2,
+          "pressure": 0.0,
+          "valid_to": "2027-01-02T18:00:00Z"
         },
         {
           "id": "port792",
@@ -334,7 +334,7 @@
           "max_wind_ms": 6.9,
           "max_precip_24h_mm": 1.7,
           "pressure": 0.0,
-          "valid_to": "2027-01-02T12:00:00Z"
+          "valid_to": "2027-01-02T18:00:00Z"
         },
         {
           "id": "port57",
@@ -342,10 +342,10 @@
           "country": "Belgium",
           "lat": 51.2794,
           "lon": 4.3178,
-          "max_wind_ms": 9.2,
+          "max_wind_ms": 7.8,
           "max_precip_24h_mm": 12.5,
           "pressure": 0.0,
-          "valid_to": "2027-01-02T12:00:00Z"
+          "valid_to": "2027-01-02T18:00:00Z"
         },
         {
           "id": "port1201",
@@ -353,10 +353,10 @@
           "country": "Singapore",
           "lat": 1.272,
           "lon": 103.7075,
-          "max_wind_ms": 5.6,
-          "max_precip_24h_mm": 26.1,
+          "max_wind_ms": 6.3,
+          "max_precip_24h_mm": 23.8,
           "pressure": 0.0,
-          "valid_to": "2027-01-02T12:00:00Z"
+          "valid_to": "2027-01-02T18:00:00Z"
         },
         {
           "id": "port1073",
@@ -367,7 +367,7 @@
           "max_wind_ms": 7.6,
           "max_precip_24h_mm": 1.3,
           "pressure": 0.0,
-          "valid_to": "2027-01-02T12:00:00Z"
+          "valid_to": "2027-01-02T18:00:00Z"
         },
         {
           "id": "port425",
@@ -376,9 +376,9 @@
           "lat": 23.0275,
           "lon": 113.4836,
           "max_wind_ms": 4.7,
-          "max_precip_24h_mm": 0.7,
+          "max_precip_24h_mm": 1.5,
           "pressure": 0.0,
-          "valid_to": "2027-01-02T12:00:00Z"
+          "valid_to": "2027-01-02T18:00:00Z"
         },
         {
           "id": "port1425",
@@ -389,7 +389,7 @@
           "max_wind_ms": 6.8,
           "max_precip_24h_mm": 1.2,
           "pressure": 0.0,
-          "valid_to": "2027-01-02T12:00:00Z"
+          "valid_to": "2027-01-02T18:00:00Z"
         },
         {
           "id": "port824",
@@ -397,13 +397,13 @@
           "country": "China",
           "lat": 29.9208,
           "lon": 121.8818,
-          "max_wind_ms": 10.4,
+          "max_wind_ms": 8.9,
           "max_precip_24h_mm": 13.3,
           "pressure": 0.0,
-          "valid_to": "2027-01-02T12:00:00Z"
+          "valid_to": "2027-01-02T18:00:00Z"
         }
       ],
-      "source_collected_at": "2026-12-26T13:41:55.746802+00:00"
+      "source_collected_at": "2026-12-26T22:23:24.908220+00:00"
     },
     "hazard_proximity": {
       "key": "hazard_proximity",
@@ -456,15 +456,10 @@
           "url": "https://www.gdacs.org/report.aspx?eventid=1584114&episodeid=1754194&eventtype=EQ"
         }
       ],
-      "source_collected_at": "2026-12-26T13:41:55.746802+00:00"
+      "source_collected_at": "2026-12-26T22:23:24.908220+00:00"
     }
   },
   "history": [
-    {
-      "generated": "2026-11-25T09:05:24.567650+00:00",
-      "score": 8.8,
-      "status": "BASELINE"
-    },
     {
       "generated": "2026-11-25T21:57:33.946462+00:00",
       "score": 12.3,
@@ -758,6 +753,11 @@
     {
       "generated": "2026-12-26T13:41:55.746802+00:00",
       "score": 20.4,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-26T22:23:24.908220+00:00",
+      "score": 20.2,
       "status": "BASELINE"
     }
   ],
