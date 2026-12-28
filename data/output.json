@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "port-congestion-pulse",
-    "generated": "2026-12-28T07:20:53.473922+00:00",
+    "generated": "2026-12-28T22:56:57.814818+00:00",
     "mode": "partial",
     "version": "2.0.0",
     "horizon": "0–9 days",
@@ -430,11 +430,6 @@
   },
   "history": [
     {
-      "generated": "2026-11-27T21:36:41.784875+00:00",
-      "score": 8.8,
-      "status": "BASELINE"
-    },
-    {
       "generated": "2026-11-28T08:23:37.660896+00:00",
       "score": 8.8,
       "status": "BASELINE"
@@ -726,6 +721,11 @@
     },
     {
       "generated": "2026-12-28T07:20:53.473922+00:00",
+      "score": 16.7,
+      "status": "BASELINE"
+    },
+    {
+      "generated": "2026-12-28T22:56:57.814818+00:00",
       "score": 16.7,
       "status": "BASELINE"
     }
